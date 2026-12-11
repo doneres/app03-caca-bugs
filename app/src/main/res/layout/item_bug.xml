@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cartão reutilizável que representa um único bug -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardBug"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="5dp"
+    android:layout_marginBottom="5dp"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardBackgroundColor="@color/superficie"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="0dp"
+    app:rippleColor="@color/laranja_alerta"
+    app:strokeColor="@color/superficie_borda"
+    app:strokeWidth="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingEnd="12dp"
+        android:paddingBottom="12dp">
+
+        <!-- Faixa lateral colorida conforme a gravidade -->
+        <View
+            android:id="@+id/viewFaixaGravidade"
+            android:layout_width="6dp"
+            android:layout_height="0dp"
+            android:background="@color/gravidade_baixa"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/imgBug"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="12dp"
+            android:contentDescription="@string/cd_bug_baixa"
+            app:layout_constraintStart_toEndOf="@id/viewFaixaGravidade"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@drawable/ic_bug_baixa" />
+
+        <TextView
+            android:id="@+id/txtCodigo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="8dp"
+            android:fontFamily="monospace"
+            android:textColor="@color/laranja_alerta"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/txtStatus"
+            app:layout_constraintStart_toEndOf="@id/imgBug"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="BUG-001" />
+
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_selo"
+            android:paddingStart="10dp"
+            android:paddingTop="2dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="2dp"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="Aberto" />
+
+        <TextView
+            android:id="@+id/txtTituloBug"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="@color/texto_claro"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/txtCodigo"
+            app:layout_constraintTop_toBottomOf="@id/txtCodigo"
+            tools:text="Botão de login não responde" />
+
+        <TextView
+            android:id="@+id/txtModuloBug"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textColor="@color/texto_suave"
+            android:textSize="13sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/txtCodigo"
+            app:layout_constraintTop_toBottomOf="@id/txtTituloBug"
+            tools:text="Módulo: Tela de Login" />
+
+        <TextView
+            android:id="@+id/txtDescricaoBug"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="@color/texto_claro"
+            android:textSize="13sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/txtCodigo"
+            app:layout_constraintTop_toBottomOf="@id/txtModuloBug"
+            tools:text="Ao tocar em Entrar nada acontece quando a senha tem caracteres especiais." />
+
+        <TextView
+            android:id="@+id/txtGravidadeBug"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_selo"
+            android:paddingStart="10dp"
+            android:paddingTop="2dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="2dp"
+            android:textColor="@color/fundo"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@id/txtCodigo"
+            app:layout_constraintTop_toBottomOf="@id/txtDescricaoBug"
+            tools:text="G1 · Baixa" />
+
+        <!-- Cinco blocos: quantos estão acesos indica a gravidade -->
+        <LinearLayout
+            android:id="@+id/layoutBlocosGravidade"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="@id/txtGravidadeBug"
+            app:layout_constraintStart_toEndOf="@id/txtGravidadeBug"
+            app:layout_constraintTop_toTopOf="@id/txtGravidadeBug">
+
+            <View
+                android:id="@+id/viewBloco1"
+                android:layout_width="14dp"
+                android:layout_height="6dp"
+                android:layout_marginStart="0dp"
+                android:background="@drawable/bg_bloco_gravidade" />
+
+            <View
+                android:id="@+id/viewBloco2"
+                android:layout_width="14dp"
+                android:layout_height="6dp"
+                android:layout_marginStart="3dp"
+                android:background="@drawable/bg_bloco_gravidade" />
+
+            <View
+                android:id="@+id/viewBloco3"
+                android:layout_width="14dp"
+                android:layout_height="6dp"
+                android:layout_marginStart="3dp"
+                android:background="@drawable/bg_bloco_gravidade" />
+
+            <View
+                android:id="@+id/viewBloco4"
+                android:layout_width="14dp"
+                android:layout_height="6dp"
+                android:layout_marginStart="3dp"
+                android:background="@drawable/bg_bloco_gravidade" />
+
+            <View
+                android:id="@+id/viewBloco5"
+                android:layout_width="14dp"
+                android:layout_height="6dp"
+                android:layout_marginStart="3dp"
+                android:background="@drawable/bg_bloco_gravidade" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

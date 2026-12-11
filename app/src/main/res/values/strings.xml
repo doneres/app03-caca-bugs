@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Caça-Bugs</string>
+
+    <!-- Cabeçalho -->
+    <string name="cd_logo">Logotipo do Caça-Bugs: um besouro laranja dentro de uma mira</string>
+    <string name="titulo_app">Caça-Bugs</string>
+    <string name="subtitulo_app">Central de Bugs · registre, corrija, pontue</string>
+
+    <!-- Formulário -->
+    <string name="hint_titulo">Título do problema</string>
+    <string name="hint_modulo">Módulo ou tela</string>
+    <string name="hint_descricao">Descrição do erro</string>
+    <string name="rotulo_gravidade">Gravidade</string>
+    <string name="valor_gravidade">%1$d · %2$s</string>
+    <string name="btn_registrar">Registrar bug</string>
+
+    <string name="nivel_baixa">Baixa</string>
+    <string name="nivel_media">Média</string>
+    <string name="nivel_alta">Alta</string>
+    <string name="nivel_critica">Crítica</string>
+
+    <string name="erro_titulo">Dê um título ao bug.</string>
+    <string name="erro_modulo">Informe onde o bug aconteceu.</string>
+    <string name="erro_descricao">Descreva o erro com pelo menos %1$d caracteres.</string>
+    <string name="msg_registrado">%1$s registrado. Boa caçada!</string>
+
+    <!-- Painel -->
+    <string name="rotulo_total">Total</string>
+    <string name="rotulo_abertos">Abertos</string>
+    <string name="rotulo_corrigidos">Corrigidos</string>
+    <string name="rotulo_pontos">Pontos</string>
+
+    <!-- Lista -->
+    <string name="dica_lista">Toque para corrigir/reabrir · Segure para excluir</string>
+    <string name="lista_vazia">Nenhum bug registrado.\nO sistema parece perfeito… por enquanto!</string>
+    <string name="msg_removido">%1$s removido: %2$s</string>
+    <string name="msg_corrigido">%1$s corrigido! +%2$d pontos</string>
+    <string name="msg_reaberto">%1$s reaberto. O bug voltou!</string>
+
+    <!-- Cartão -->
+    <string name="cd_bug_baixa">Ícone de bug de gravidade baixa</string>
+    <string name="cd_bug_media">Ícone de bug de gravidade média</string>
+    <string name="cd_bug_alta">Ícone de bug de gravidade alta</string>
+    <string name="cd_bug_corrigido">Ícone de bug corrigido, com um sinal de confirmação</string>
+    <string name="status_aberto">Aberto</string>
+    <string name="status_corrigido">Corrigido</string>
+    <string name="modulo_item">Módulo: %1$s</string>
+    <string name="gravidade_item">G%1$d · %2$s</string>
+</resources>

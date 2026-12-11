@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.CacaBugs" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/laranja_alerta</item>
+        <item name="colorPrimaryVariant">@color/superficie</item>
+        <item name="colorOnPrimary">@color/fundo</item>
+        <item name="colorSecondary">@color/laranja_alerta</item>
+        <item name="colorOnSecondary">@color/fundo</item>
+        <item name="colorError">@color/erro</item>
+        <item name="android:windowBackground">@color/fundo</item>
+        <item name="android:statusBarColor">@color/fundo</item>
+        <item name="android:navigationBarColor">@color/fundo</item>
+        <item name="android:textColorPrimary">@color/texto_claro</item>
+        <item name="android:textColorSecondary">@color/texto_suave</item>
+        <item name="textInputStyle">@style/Widget.CacaBugs.Campo</item>
+    </style>
+
+    <style name="Widget.CacaBugs.Campo" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense">
+        <item name="boxStrokeColor">@color/laranja_alerta</item>
+        <item name="hintTextColor">@color/laranja_alerta</item>
+        <item name="android:textColorHint">@color/texto_suave</item>
+        <item name="boxCornerRadiusTopStart">10dp</item>
+        <item name="boxCornerRadiusTopEnd">10dp</item>
+        <item name="boxCornerRadiusBottomStart">10dp</item>
+        <item name="boxCornerRadiusBottomEnd">10dp</item>
+        <item name="errorTextColor">@color/erro</item>
+        <item name="boxStrokeErrorColor">@color/erro</item>
+    </style>
+
+    <!-- Número grande do painel -->
+    <style name="Painel.Valor" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/texto_claro</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">monospace</item>
+    </style>
+
+    <!-- Rótulo pequeno do painel -->
+    <style name="Painel.Rotulo" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/texto_suave</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+    </style>
+
+    <!-- Caixa de cada indicador do painel -->
+    <style name="Painel.Caixa" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+    </style>
+</resources>
